@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#300b20">
+  <meta name="description" content="Một lời chúc Giáng sinh nhỏ dành riêng cho người mình yêu.">
+  <title>Merry Christmas My Love ❤️</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: "Be Vietnam Pro", "Segoe UI", Arial, sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+      overflow-x: hidden;
+      background:
+        radial-gradient(ellipse at 50% 42%, rgb(118 33 62 / 92%), transparent 53%),
+        radial-gradient(ellipse at bottom, #300b20 15%, #10030b 78%);
+      color: #fff;
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      min-height: 100vh;
+      min-height: 100svh;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 20px;
+      text-align: center;
+    }
+
+    .card {
+      width: min(100%, 720px);
+      padding: clamp(28px, 6vw, 56px) clamp(20px, 6vw, 52px);
+      border: 1px solid rgb(255 192 211 / 22%);
+      border-radius: 28px;
+      background: rgb(44 8 28 / 45%);
+      box-shadow: 0 24px 90px rgb(0 0 0 / 24%), inset 0 1px rgb(255 255 255 / 8%);
+      backdrop-filter: blur(8px);
+    }
+
+    .title {
+      margin: 0 0 30px;
+      color: #ffd5e2;
+      font-size: clamp(26px, 5vw, 43px);
+      font-weight: 800;
+      text-shadow: 0 0 10px #ff8bad, 0 0 25px #ff477e;
+    }
+
+    #message {
+      display: flex;
+      min-height: 180px;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #fff0f5;
+      font-size: clamp(18px, 3.8vw, 25px);
+      font-weight: 500;
+      line-height: 1.8;
+      overflow-wrap: anywhere;
+      text-shadow: 0 0 12px #ff9fbd;
+    }
+
+    button {
+      margin-top: 24px;
+      padding: 15px 34px;
+      border: 1px solid #ffc0d3;
+      border-radius: 45px;
+      background: linear-gradient(135deg, #ff477e, #a9144c);
+      box-shadow: 0 0 20px rgb(255 107 155 / 75%), 0 0 40px rgb(255 71 126 / 45%);
+      color: #fff;
+      font: 700 16px/1.4 "Be Vietnam Pro", "Segoe UI", Arial, sans-serif;
+      cursor: pointer;
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    button:hover {
+      transform: translateY(-2px) scale(1.04);
+      box-shadow: 0 0 25px rgb(255 107 155 / 90%), 0 0 48px rgb(255 71 126 / 58%);
+    }
+
+    button:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 5px;
+    }
+
+    .fade {
+      animation: fade-in 700ms ease both;
+    }
+
+    @keyframes fade-in {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .big-heart {
+      position: fixed;
+      z-index: 1;
+      top: 50%;
+      right: max(5%, calc((100vw - 1200px) / 2));
+      pointer-events: none;
+      font-size: clamp(65px, 10vw, 120px);
+      filter: drop-shadow(0 0 15px #ff386d) drop-shadow(0 0 30px #ff386d);
+      transform: translateY(-50%);
+      animation: heartbeat 1.2s infinite;
+    }
+
+    @keyframes heartbeat {
+      0%, 30%, 70%, 100% { transform: translateY(-50%) scale(1); }
+      15% { transform: translateY(-50%) scale(1.16); }
+      45% { transform: translateY(-50%) scale(1.1); }
+    }
+
+    .snow,
+    .floating-heart {
+      position: fixed;
+      z-index: 3;
+      pointer-events: none;
+      user-select: none;
+      will-change: transform, opacity;
+    }
+
+    .snow {
+      top: -30px;
+      color: #fff;
+      animation: snow-fall linear forwards;
+    }
+
+    @keyframes snow-fall {
+      to { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+    }
+
+    .floating-heart {
+      bottom: -40px;
+      animation: heart-fly 6s linear forwards;
+    }
+
+    @keyframes heart-fly {
+      to { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+    }
+
+    .kiss {
+      margin-bottom: 18px;
+      font-size: clamp(82px, 15vw, 130px);
+      filter: drop-shadow(0 0 20px #ff8bad);
+      animation: kiss-pulse 1.5s infinite;
+    }
+
+    @keyframes kiss-pulse {
+      0%, 100% { transform: scale(.85) rotate(-6deg); }
+      50% { transform: scale(1.1) rotate(6deg); }
+    }
+
+    .final-text {
+      color: #ffd1df;
+      font-size: clamp(23px, 5vw, 38px);
+      font-weight: 800;
+      text-shadow: 0 0 15px #ff477e, 0 0 30px #ff477e;
+    }
+
+    .final-note {
+      margin-top: 18px;
+      font-size: clamp(17px, 3.8vw, 22px);
+      line-height: 1.8;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 22px 16px; }
+      .card { padding: 34px 20px; border-radius: 22px; }
+      .title { margin-bottom: 20px; }
+      #message { min-height: 190px; font-size: 19px; }
+      .big-heart { top: 10%; right: 7%; font-size: 54px; opacity: .65; }
+      button { padding: 14px 28px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="big-heart" aria-hidden="true">❤️</div>
+  <main class="container">
+    <section class="card" aria-label="Lời chúc Giáng sinh">
+      <h1 class="title" id="title">🎄 Merry Christmas 🎄</h1>
+      <div id="message" aria-live="polite" aria-atomic="true">
+        Anh có một món quà nhỏ<br>muốn dành riêng cho em... ❤️
+      </div>
+      <button id="start" type="button">MỞ MÓN QUÀ ❤️</button>
+    </section>
+  </main>
+
+  <script>
+    const messages = [
+      "Gửi cô gái anh yêu nhất... ❤️",
+      "Giáng sinh lại đến rồi...",
+      "Anh chúc em luôn vui vẻ,",
+      "luôn xinh đẹp và bình an.",
+      "Mong rằng mọi điều tốt đẹp nhất",
+      "sẽ luôn đến với cô gái của anh.",
+      "Có thể ngoài kia trời rất lạnh...",
+      "Nhưng anh mong trái tim em",
+      "luôn cảm nhận được sự ấm áp.",
+      "Anh không mong điều gì quá lớn lao...",
+      "Chỉ mong những mùa Giáng sinh sau này,",
+      "người ở bên cạnh em vẫn luôn là anh.",
+      "Cảm ơn em vì đã xuất hiện",
+      "và trở thành một phần đặc biệt",
+      "trong cuộc sống của anh.",
+      "Anh mong chúng ta sẽ cùng nhau",
+      "đi qua thật nhiều mùa đông nữa.",
+      "Merry Christmas, tình yêu của anh! 🎄❤️"
+    ];
+
+    const messageBox = document.querySelector("#message");
+    const startButton = document.querySelector("#start");
+    const title = document.querySelector("#title");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let messageIndex = 0;
+    let started = false;
+    let snowTimer;
+    let heartTimer;
+
+    function addParticle(className, text, duration, size) {
+      const particle = document.createElement("span");
+      particle.className = className;
+      particle.textContent = text;
+      particle.setAttribute("aria-hidden", "true");
+      particle.style.left = `${Math.random() * 100}vw`;
+      particle.style.fontSize = `${size}px`;
+      particle.style.animationDuration = `${duration}s`;
+      particle.addEventListener("animationend", () => particle.remove(), { once: true });
+      document.body.appendChild(particle);
+    }
+
+    function startAmbientEffects() {
+      if (reducedMotion.matches || snowTimer || heartTimer) return;
+      snowTimer = window.setInterval(() => {
+        addParticle("snow", "❄", 5 + Math.random() * 6, 10 + Math.random() * 20);
+      }, 220);
+      heartTimer = window.setInterval(() => {
+        addParticle("floating-heart", "❤️", 6, 15 + Math.random() * 25);
+      }, 900);
+    }
+
+    function stopAmbientEffects() {
+      window.clearInterval(snowTimer);
+      window.clearInterval(heartTimer);
+      snowTimer = undefined;
+      heartTimer = undefined;
+      document.querySelectorAll(".snow, .floating-heart").forEach((particle) => particle.remove());
+    }
+
+    function showMessage() {
+      if (messageIndex >= messages.length) {
+        showFinal();
+        return;
+      }
+
+      messageBox.classList.remove("fade");
+      void messageBox.offsetWidth;
+      messageBox.textContent = messages[messageIndex].normalize("NFC");
+      messageBox.classList.add("fade");
+      messageIndex += 1;
+      window.setTimeout(showMessage, 2800);
+    }
+
+    function showFinal() {
+      title.hidden = true;
+      messageBox.classList.remove("fade");
+      messageBox.replaceChildren();
+
+      const kiss = document.createElement("div");
+      kiss.className = "kiss";
+      kiss.setAttribute("aria-hidden", "true");
+      kiss.textContent = "💋";
+
+      const finalText = document.createElement("div");
+      finalText.className = "final-text";
+      finalText.textContent = "Một nụ hôn dành riêng cho em ❤️";
+
+      const finalNote = document.createElement("div");
+      finalNote.className = "final-note";
+      finalNote.append("Merry Christmas, my love! 🎄", document.createElement("br"));
+      finalNote.append(document.createElement("br"), "Anh yêu em rất nhiều! ❤️");
+
+      messageBox.append(kiss, finalText, finalNote);
+      void messageBox.offsetWidth;
+      messageBox.classList.add("fade");
+    }
+
+    startButton.addEventListener("click", () => {
+      if (started) return;
+      started = true;
+      startButton.hidden = true;
+      startAmbientEffects();
+      showMessage();
+    });
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) {
+        stopAmbientEffects();
+      } else if (started && !reducedMotion.matches && messageIndex < messages.length) {
+        startAmbientEffects();
+      }
+    });
+
+    reducedMotion.addEventListener("change", () => {
+      if (reducedMotion.matches) stopAmbientEffects();
+      else if (started && !document.hidden && messageIndex < messages.length) startAmbientEffects();
+    });
+  </script>
+</body>
+</html>
